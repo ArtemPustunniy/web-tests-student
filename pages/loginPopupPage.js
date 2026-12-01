@@ -9,4 +9,7 @@ export class LoginPopupPage extends BasePage {
     async submit() {
         await this.page.locator('[data-marker="login-submit-button"]').click();
     }
+    async openRegistration() {
+        await this.page.locator('[data-marker="login-modal-register-link"]').click();
+    }
 }
